@@ -1,300 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
- <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1153618500545856');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1153618500545856&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102c65">
-<title>Blue Horizon | Market Learning</title>
-
-<!-- Add your Meta Pixel ID -->
-<script>
-const PIXEL_ID = "YOUR_PIXEL_ID";
-if(PIXEL_ID && PIXEL_ID !== "YOUR_PIXEL_ID"){
-!function(f,b,e,v,n,t,s){
-if(f.fbq)return;n=f.fbq=function(){
-n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=true;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)
-}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init',PIXEL_ID);
-fbq('track','PageView');
-}
-</script>
-
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2b"><title>Market Circle</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
- min-height:100svh;
- background:#eaf0fa;
- font-family:Arial,sans-serif;
- display:flex;
- justify-content:center;
- align-items:center;
- padding:10px;
- color:#10244c;
-}
-.page{
- width:100%;
- max-width:400px;
- min-height:min(760px,calc(100svh - 20px));
- background:#fff;
- border-radius:8px;
- overflow:hidden;
- display:flex;
- flex-direction:column;
- justify-content:space-between;
- box-shadow:0 15px 45px #102c6520;
-}
-.hero{
- background:#102c65;
- color:#fff;
- padding:22px 20px 26px;
- position:relative;
- text-align:center;
-}
-.hero:after{
- content:"";
- position:absolute;
- width:160px;height:160px;
- border:1px solid #ffffff25;
- border-radius:50%;
- right:-65px;top:-70px;
-}
-.brand{
- font-size:10px;
- letter-spacing:4px;
- color:#b9d2ff;
- font-weight:bold;
-}
-.logo{
- width:88px;height:88px;
- border-radius:50%;
- border:4px solid #fff;
- object-fit:cover;
- margin:15px auto 10px;
- display:block;
- background:#dce6f8;
-}
-h1{
- font-size:25px;
- letter-spacing:.5px;
- margin:6px 0;
-}
-.hero p{
- color:#d5e2ff;
- font-size:12px;
- line-height:1.5;
-}
-.join{
- display:block;
- width:90%;
- margin:16px auto 0;
- background:#ff9d38;
- color:#172c52;
- text-decoration:none;
- padding:15px 10px;
- font-weight:900;
- font-size:14px;
- letter-spacing:1px;
- border-radius:5px;
-}
-.main{
- padding:20px 21px 12px;
- flex:1;
- display:flex;
- flex-direction:column;
- justify-content:center;
-}
-.eyebrow{
- color:#e58a2d;
- font-size:10px;
- letter-spacing:3px;
- font-weight:bold;
-}
-.heading{
- font-size:22px;
- line-height:1.2;
- margin:8px 0;
- color:#102c65;
-}
-.description{
- font-size:12px;
- line-height:1.6;
- color:#687791;
-}
-.line{
- height:1px;
- background:#dce4f0;
- margin:15px 0;
-}
-.topic{
- display:flex;
- align-items:center;
- gap:12px;
- padding:9px 0;
- border-bottom:1px solid #e9edf4;
- text-align:left;
-}
-.number{
- color:#e58a2d;
- font-weight:900;
- font-size:20px;
- min-width:28px;
-}
-.topic b{
- display:block;
- font-size:12px;
- color:#183565;
-}
-.topic small{
- display:block;
- color:#8490a5;
- font-size:10px;
- margin-top:3px;
-}
-.warning{
- background:#f0f4fb;
- border-left:3px solid #ff9d38;
- padding:10px;
- color:#63718b;
- font-size:10px;
- line-height:1.5;
- margin-top:13px;
-}
-.bottom{
- padding:12px 16px 14px;
- text-align:center;
-}
-.links{
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:15px;
- margin-bottom:13px;
-}
-.links a{
- color:#435b84;
- font-size:10px;
- text-decoration:none;
- font-weight:bold;
-}
-.credit{
- background:#102c65;
- border-radius:5px;
- padding:12px;
-}
-.credit a{
- color:#ffd27e;
- font-size:12px;
- font-weight:900;
- letter-spacing:1.5px;
- text-decoration:none;
-}
-@media(max-height:680px){
- .hero{padding:12px 15px}
- .logo{width:66px;height:66px;margin:8px auto}
- .main{padding:10px 18px}
- .line{margin:8px 0}
- .topic{padding:6px 0}
- .warning{margin-top:7px}
- .bottom{padding:8px 12px}
-}
-</style>
-</head>
-
-<body>
-<main class="page">
-
-<section class="hero">
- <div class="brand">BLUE HORIZON • LEARNING</div>
- <img src="logo.png" class="logo" alt="Profile">
- <h1>GAUTAM JHA</h1>
- <p>Discover financial knowledge. Understand market concepts.</p>
-
- <a class="join"
- href="https://t.me/+4KQyvjlNpwhhMWY1"
- target="_blank" rel="noopener noreferrer"
- onclick="trackTelegram()">
- JOIN TELEGRAM &nbsp; →
- </a>
-</section>
-
-<section class="main">
- <div class="eyebrow">YOUR LEARNING JOURNEY</div>
- <div class="heading">Explore the world of markets.</div>
- <p class="description">
- A simple educational space to understand stock market
- terminology, research concepts and financial risk.
- </p>
-
- <div class="line"></div>
-
- <div class="topic">
-  <span class="number">01</span>
-  <div><b>Market Fundamentals</b>
-  <small>Learn how financial markets work.</small></div>
- </div>
-
- <div class="topic">
-  <span class="number">02</span>
-  <div><b>Technical Concepts</b>
-  <small>Understand charts and terminology.</small></div>
- </div>
-
- <div class="topic">
-  <span class="number">03</span>
-  <div><b>Research & Awareness</b>
-  <small>Explore research and risk concepts.</small></div>
- </div>
-
- <div class="warning">
-  Educational information only. Not investment advice.
-  Markets involve risk and returns are never guaranteed.
- </div>
-</section>
-
-<footer class="bottom">
- <nav class="links">
-  <a href="content.html">CONTENT</a>
-  <a href="disclaimer.html">DISCLAIMER</a>
-  <a href="privacy.html">PRIVACY POLICY</a>
- </nav>
- <div class="credit">
-  <a href="https://t.me/+MoXDDykABAllMWJl"
-  target="_blank" rel="noopener noreferrer">
-  AD MANAGE BY SNOWADS
-  </a>
- </div>
-</footer>
-
+*{box-sizing:border-box}body{margin:0;min-height:100svh;padding:10px;display:grid;place-items:center;background:#eef2f8;color:#17243b;font-family:Arial,sans-serif}
+.site{width:min(100%,410px);min-height:min(800px,calc(100svh - 20px));background:white;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 65px #17243b20}
+.hero{background:linear-gradient(145deg,#101a2b,#203e70 72%,#315ee8);color:white;padding:18px 20px 22px;text-align:center}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:bold;letter-spacing:2px;color:#dbeafe}
+.pill{border:1px solid #bde9f577;border-radius:30px;padding:6px 9px;font-size:9px;color:#bde9f5}
+.logo{width:86px;height:86px;border-radius:50%;border:3px solid white;object-fit:cover;margin:17px auto 10px;display:block;background:#dbeafe}
+h1{font-size:27px;line-height:1.08;margin:7px 0;letter-spacing:-.7px}
+.sub{font-size:12px;line-height:1.55;color:#d7e6fa;max-width:295px;margin:auto}
+.cta{display:block;margin:15px auto 0;width:min(100%,290px);padding:14px;border-radius:12px;background:#b9f1dc;color:#123047;text-decoration:none;font-size:13px;font-weight:900;letter-spacing:.4px}
+main{padding:18px 20px 12px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:9px;font-weight:900;letter-spacing:2.5px;color:#315ee8}
+h2{font-size:21px;margin:6px 0}.intro{font-size:11px;line-height:1.6;color:#718096;margin:0 0 12px}
+.item{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #edf1f7}
+.num{width:32px;height:32px;border-radius:11px;background:#eef4ff;color:#315ee8;display:grid;place-items:center;font-weight:900;font-size:11px;flex:none}
+.item b{display:block;font-size:11px}.item small{display:block;font-size:10px;color:#718096;margin-top:3px}
+.notice{margin-top:10px;padding:10px;border-radius:11px;background:#f4f7fb;border:1px solid #e6edf6;color:#65748b;font-size:9px;line-height:1.5}
+footer{text-align:center;padding:10px 16px 14px}.links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:11px}
+.links a{font-size:9px;font-weight:800;color:#69778d;text-decoration:none}
+.credit{border:1px solid #d8e2f2;background:#f5f8ff;border-radius:10px;padding:10px}
+.credit a{font-size:11px;font-weight:950;letter-spacing:1.4px;color:#294a9c;text-decoration:none}
+@media(max-height:700px){.hero{padding:12px 17px 15px}.logo{width:66px;height:66px;margin:9px auto 6px}h1{font-size:22px}.cta{margin-top:9px;padding:11px}main{padding:10px 17px 7px}.item{padding:7px 0}.notice{margin-top:7px;padding:7px}footer{padding:7px 12px 9px}}
+@media(max-height:610px){body{padding:4px}.site{min-height:calc(100svh - 8px)}.hero{padding:8px 14px}.logo{width:52px;height:52px;margin:5px auto}h1{font-size:19px}.sub{font-size:10px}.cta{margin-top:7px;padding:9px}main{padding:7px 14px 4px}h2{font-size:17px}.item{padding:5px 0}.num{width:26px;height:26px}.notice{font-size:8px;margin-top:5px}footer{padding:5px 10px 7px}.links{margin-bottom:6px}}
+</style></head><body><div class="site">
+<header class="hero">
+<div class="nav"><span>MARKET CIRCLE</span><span class="pill">LEARNING COMMUNITY</span></div>
+<img src="logo.png" class="logo" alt="Community logo">
+<h1>Learn the Market.<br>At Your Own Pace.</h1>
+<p class="sub">Explore market basics, financial terms and risk awareness in a friendly educational space.</p>
+<a class="cta" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener noreferrer" onclick="trackTelegram()">EXPLORE TELEGRAM COMMUNITY ↗</a>
+</header>
+<main>
+<div class="kicker">WHAT YOU CAN EXPLORE</div><h2>Clear topics. Better understanding.</h2>
+<p class="intro">Build your knowledge one concept at a time with beginner-friendly learning material.</p>
+<div class="item"><span class="num">01</span><div><b>Market Fundamentals</b><small>Exchanges, indices and common terminology</small></div></div>
+<div class="item"><span class="num">02</span><div><b>Chart Education</b><small>Chart types and basic market concepts</small></div></div>
+<div class="item"><span class="num">03</span><div><b>Risk Awareness</b><small>Understand volatility and uncertainty</small></div></div>
+<div class="notice">Educational information only. Not investment advice or a recommendation to buy or sell securities. Markets involve risk; returns are not guaranteed.</div>
 </main>
-
+<footer>
+<nav class="links"><a href="content.html">CONTENT</a><a href="disclaimer.html">DISCLAIMER</a><a href="privacy.html">PRIVACY POLICY</a></nav>
+<div class="credit"><a href="https://t.me/YOUR_SNOWADS_TELEGRAM" target="_blank" rel="noopener noreferrer">AD MANAGE BY SNOWADS</a></div>
+</footer></div>
 <script>
-function trackTelegram(){
- if(typeof fbq==="function"){
-  fbq('trackCustom','TelegramButtonClick');
- }
-}
-</script>
-</body>
-</html>
+(function(){var id="YOUR_PIXEL_ID";if(!id||id==="YOUR_PIXEL_ID")return;
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=true;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init",id);fbq("track","PageView")})();
+function trackTelegram(){if(typeof fbq==="function")fbq("trackCustom","TelegramCommunityClick")}
+</script></body></html>
